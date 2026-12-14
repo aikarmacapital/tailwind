@@ -1,6 +1,6 @@
 {
- "name": "Tailwind",
- "short_name": "Tailwind",
+ "name": "Karma Tailwind",
+ "short_name": "Karma Tailwind",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
